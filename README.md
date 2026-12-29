@@ -4,6 +4,8 @@ Portfólio pessoal bilíngue (português/inglês) e responsivo, construído apen
 com HTML, CSS e JavaScript puro — sem frameworks, sem etapa de build e sem
 dependências externas.
 
+**Demo online:** https://kauanpedrosa.github.io/bilingual-portfolio/
+
 ## Problema que resolve
 
 Quem busca uma oportunidade como desenvolvedor júnior precisa apresentar seus
