@@ -6,6 +6,8 @@ dependências externas.
 
 **Demo online:** https://kauanpedrosa.github.io/bilingual-portfolio/
 
+![Tela inicial do portfólio](docs/screenshot.png)
+
 ## Problema que resolve
 
 Quem busca uma oportunidade como desenvolvedor júnior precisa apresentar seus
